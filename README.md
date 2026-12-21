@@ -70,6 +70,12 @@ python -B keys/history/verify.py
 
 The [full replay](keys/README.md#run-the-audit) verifies the original file digests before reconstructing the results. The [explorer build](explorer/README.md) regenerates the standalone search page and poster. Keep the Python interpreter’s standard assertion checks enabled.
 
+## Related work
+
+Other projects have documented problems with this field. [Giulia Taurino’s collection analysis](https://giuliataurino.github.io/paa_met_semantic_mapping/docs/semantic-analysis.html) checks where one CSV number appears against different Getty ULAN identities. [Semvia’s Met documentation](https://github.com/SemviaIO/met/blob/542e38759d5c0c551989504992f7a1ba6799ef66/README.md#L83-L97) cautions against using the field as an artist key and discusses multi-artist rows.
+
+This study asks when the final character disappeared, how many rows the transformation explains, and where a candidate link can be recovered. [Compare the two June 14 files](keys/history/README.md) or [inspect the recovery checks](keys/README.md). The historical evidence identifies a change in the published values. It cannot identify the software or people responsible.
+
 ## Sources
 
 The [Met Open Access collection](https://github.com/metmuseum/openaccess) supplies the source files, [API](https://metmuseum.github.io/) and public-domain photographs. [Source credits and notices](SOURCES.md) cover these materials, Getty, Wikidata and the explorer’s fonts. This independent study makes no claim of museum endorsement, priority or curatorial acceptance.
