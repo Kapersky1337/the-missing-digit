@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 456" width="840" height="456" role="img" aria-labelledby="title desc">
+<title id="title">The same 422 objects in ten files, then one, then ten</title>
+<desc id="desc">Replaying two June 14, 2021 Met exports with the same grouping operation. Ten distinct IDs were reduced to 16229. Restoring only the ID field recreated the original ten files and their membership. Each connecting line represents one ID.</desc>
+<style>
+text{font:17px Arial,Helvetica,sans-serif;fill:#24221e}
+.top{font:600 14px 'Courier New',monospace;letter-spacing:1px;fill:#675849}
+.head{font:34px Georgia,serif;letter-spacing:-1px}
+.id{font:17px 'Courier New',monospace}
+.em{font-weight:bold;fill:#9e3c20}
+.edge{stroke:#a9482b;stroke-width:1.8;fill:none}
+.legend{font:15px Arial,sans-serif;fill:#5d5449}
+</style>
+<rect width="840" height="456" fill="#f7f4ec" rx="12"/>
+<g text-anchor="middle">
+<text x="145" y="32" class="top">12:05 UTC</text><text x="145" y="72" class="head">10 files</text>
+<text x="420" y="32" class="top">22:20 UTC</text><text x="420" y="72" class="head">1 file</text>
+<text x="695" y="32" class="top">ID RESTORED</text><text x="695" y="72" class="head">10 files</text>
+</g><path stroke="#bdb5a8" d="M28 94h784M28 400h784"/>
+<text x="30" y="118">Ranson</text><text x="188" y="118" text-anchor="end" class="id">2</text>
+<text x="215" y="118" class="id">16229<tspan class="em">0</tspan></text>
+<path class="edge" d="M286 112C312 112 319 222 342 222M498 222C521 222 528 112 554 112"/>
+<text x="565" y="118" class="id">16229<tspan class="em">0</tspan></text><text x="647" y="118">Ranson</text><text x="809" y="118" text-anchor="end" class="id">2</text>
+<text x="30" y="146">Raphael</text><text x="188" y="146" text-anchor="end" class="id">22</text>
+<text x="215" y="146" class="id">16229<tspan class="em">1</tspan></text>
+<path class="edge" d="M286 140C312 140 319 227 342 227M498 227C521 227 528 140 554 140"/>
+<text x="565" y="146" class="id">16229<tspan class="em">1</tspan></text><text x="647" y="146">Raphael</text><text x="809" y="146" text-anchor="end" class="id">22</text>
+<text x="30" y="174">Rateau</text><text x="188" y="174" text-anchor="end" class="id">2</text>
+<text x="215" y="174" class="id">16229<tspan class="em">2</tspan></text>
+<path class="edge" d="M286 168C312 168 319 232 342 232M498 232C521 232 528 168 554 168"/>
+<text x="565" y="174" class="id">16229<tspan class="em">2</tspan></text><text x="647" y="174">Rateau</text><text x="809" y="174" text-anchor="end" class="id">2</text>
+<text x="30" y="202">Rauschenberg</text><text x="188" y="202" text-anchor="end" class="id">8</text>
+<text x="215" y="202" class="id">16229<tspan class="em">3</tspan></text>
+<path class="edge" d="M286 196C312 196 319 237 342 237M498 237C521 237 528 196 554 196"/>
+<text x="565" y="202" class="id">16229<tspan class="em">3</tspan></text><text x="647" y="202">Rauschenberg</text><text x="809" y="202" text-anchor="end" class="id">8</text>
+<text x="30" y="230">Ray</text><text x="188" y="230" text-anchor="end" class="id">2</text>
+<text x="215" y="230" class="id">16229<tspan class="em">4</tspan></text>
+<path class="edge" d="M286 224C312 224 319 242 342 242M498 242C521 242 528 224 554 224"/>
+<text x="565" y="230" class="id">16229<tspan class="em">4</tspan></text><text x="647" y="230">Ray</text><text x="809" y="230" text-anchor="end" class="id">2</text>
+<text x="30" y="258">Redon</text><text x="188" y="258" text-anchor="end" class="id">35</text>
+<text x="215" y="258" class="id">16229<tspan class="em">5</tspan></text>
+<path class="edge" d="M286 252C312 252 319 247 342 247M498 247C521 247 528 252 554 252"/>
+<text x="565" y="258" class="id">16229<tspan class="em">5</tspan></text><text x="647" y="258">Redon</text><text x="809" y="258" text-anchor="end" class="id">35</text>
+<text x="30" y="286">Reinhardt</text><text x="188" y="286" text-anchor="end" class="id">3</text>
+<text x="215" y="286" class="id">16229<tspan class="em">6</tspan></text>
+<path class="edge" d="M286 280C312 280 319 252 342 252M498 252C521 252 528 280 554 280"/>
+<text x="565" y="286" class="id">16229<tspan class="em">6</tspan></text><text x="647" y="286">Reinhardt</text><text x="809" y="286" text-anchor="end" class="id">3</text>
+<text x="30" y="314">Rembrandt</text><text x="188" y="314" text-anchor="end" class="id">327</text>
+<text x="215" y="314" class="id">16229<tspan class="em">7</tspan></text>
+<path class="edge" d="M286 308C312 308 319 257 342 257M498 257C521 257 528 308 554 308"/>
+<text x="565" y="314" class="id">16229<tspan class="em">7</tspan></text><text x="647" y="314">Rembrandt</text><text x="809" y="314" text-anchor="end" class="id">327</text>
+<text x="30" y="342">Remenick</text><text x="188" y="342" text-anchor="end" class="id">1</text>
+<text x="215" y="342" class="id">16229<tspan class="em">8</tspan></text>
+<path class="edge" d="M286 336C312 336 319 262 342 262M498 262C521 262 528 336 554 336"/>
+<text x="565" y="342" class="id">16229<tspan class="em">8</tspan></text><text x="647" y="342">Remenick</text><text x="809" y="342" text-anchor="end" class="id">1</text>
+<text x="30" y="370">Remington</text><text x="188" y="370" text-anchor="end" class="id">20</text>
+<text x="215" y="370" class="id">16229<tspan class="em">9</tspan></text>
+<path class="edge" d="M286 364C312 364 319 267 342 267M498 267C521 267 528 364 554 364"/>
+<text x="565" y="370" class="id">16229<tspan class="em">9</tspan></text><text x="647" y="370">Remington</text><text x="809" y="370" text-anchor="end" class="id">20</text>
+<rect x="342" y="199" width="156" height="92" rx="8" fill="#9e3c20"/>
+<g text-anchor="middle"><text x="420" y="239" style="font:700 29px 'Courier New',monospace;fill:white">16229</text><text x="420" y="267" style="fill:white">422 objects</text></g>
+<text x="28" y="432" class="legend">14 June 2021 · Counts include qualified credits. Each line represents one full ID.</text>
+<text x="812" y="432" class="legend" text-anchor="end">Zeel Patel</text></svg>

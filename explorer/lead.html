@@ -10,6 +10,7 @@
 <meta property="og:url" content="https://kapersky1337.github.io/the-missing-digit/"><meta name="twitter:card" content="summary_large_image">
 <style>@@STYLES@@</style></head>
 <body class="bg-[#f5f1e8] text-[#28211b] font-sans antialiased [&_a]:underline-offset-4 [&_a:hover]:underline [&_button]:cursor-pointer">
+<script type="application/json" id="rows">@@RECORDS@@</script>
 <main class="max-w-7xl px-5 sm:px-12 mx-auto">
 <header class="border-b border-[#393024]/30 py-5 flex justify-between items-center gap-4">
 <span class="text-xl font-semibold tracking-tight">Zeel Patel</span><nav class="flex items-center gap-4 sm:gap-8 text-sm"><a href="#proof" class="hidden sm:block">Evidence</a><a href="https://github.com/Kapersky1337/the-missing-digit">Code ↗</a><a href="keys/Explore.html" class="font-semibold">Search the data ↗</a></nav>
@@ -44,7 +45,34 @@
 <p class="font-mono text-[clamp(1.55rem,4vw,3.1rem)] mt-2">108316253</p>
 <a class="block mt-8 text-[#ffc39a] font-medium" href="https://github.com/Kapersky1337/the-missing-digit/tree/main/keys/history">Inspect 298 versions of the file ↗</a></div>
 </section>
-<section id="ten" class="grid lg:grid-cols-2 gap-8 lg:gap-16 py-12 sm:py-20"><div><p class="uppercase text-xs font-mono tracking-widest text-[#774128]">02 &nbsp; / &nbsp; Reconstructing the IDs</p>
+<section id="file" class="border-b border-black/25 grid gap-8 lg:gap-16 lg:grid-cols-2 py-12 sm:py-20">
+<div>
+<p class="uppercase text-xs font-mono tracking-widest text-[#774128]">02 &nbsp; / &nbsp; The Remington file</p>
+<h2 class="font-serif tracking-tight text-5xl sm:text-6xl my-5">Eight out of 417.</h2>
+<div class="text-lg leading-relaxed space-y-4 max-w-xl">
+<p>I ran a <a class="underline" href="https://github.com/kjrocker/metropolitian-cli/blob/5f53071322a23d8e207fb52f3d136b2a92f5e014/src/operations/chunk/artist.py#L106-L130">public tool</a> on every row marked 16229 in the December 14 download. It groups rows by ID and names each file after the first artist it finds.</p>
+<p>The tool named the file for Frederic Remington. Only <b>eight</b> rows named him. <b>329</b> named Rembrandt, including credits like <i>After Rembrandt</i>. The names inside the file survived.</p>
+<p>I repeated the test on the June 2021 exports. The same 422 objects produced ten files in the morning and one that evening. Restoring just the IDs brought back all ten.</p>
+<p class="text-base">I generated the files locally to test how the two exports behave.</p>
+<p class="text-base"><a class="underline" href="https://github.com/Kapersky1337/the-missing-digit/tree/main/keys/grouping">Repeat the experiment ↗</a> &nbsp; <a class="underline" href="keys/grouping/data/dec14.csv" download>Get the 417 rows ↓</a></p>
+</div></div>
+<figure class="min-w-0 self-center">
+<figcaption class="font-mono break-all text-base sm:text-xl mb-4">16229_remington_frederic.csv</figcaption>
+<div class="flex gap-x-4 gap-y-2 flex-wrap text-sm mb-5 font-medium">
+<span><b class="inline-block bg-[#aa401b] size-3 mr-1"></b>Remington · 8</span>
+<span><b class="inline-block bg-[#274954] size-3 mr-1"></b>Rembrandt · 329</span>
+<span><b class="inline-block bg-[#c6baa6] size-3 mr-1"></b>Others · 80</span>
+</div>
+<div id="marks" aria-hidden="true" class="grid grid-cols-[repeat(21,1fr)] sm:grid-cols-[repeat(29,1fr)] gap-[3px] cursor-pointer [&_i]:rounded-[2px] [&_i]:aspect-square [&_i[data-current]]:outline-2 [&_i[data-current]]:outline-offset-1 [&_i[data-current]]:outline-black"></div>
+<label for="row" class="mt-5 block text-sm">Each square is one object in CSV order. Tap a square or move the slider.</label>
+<input type="range" min="1" max="417" value="1" id="row" class="w-full h-9 accent-[#943817] cursor-pointer">
+<div class="min-h-40 border-t border-black/25 pt-3" aria-live="polite" aria-atomic="true">
+<div class="flex justify-between gap-4 text-sm mb-2"><span id="number" class="font-mono"></span><a id="object" class="underline" target="_blank" rel="noopener"></a></div>
+<p id="credit" class="text-lg font-medium"></p>
+<p id="title" class="italic leading-snug mt-1 line-clamp-3"></p>
+</div></figure>
+</section>
+<section id="ten" class="grid lg:grid-cols-2 gap-8 lg:gap-16 py-12 sm:py-20"><div><p class="uppercase text-xs font-mono tracking-widest text-[#774128]">03 &nbsp; / &nbsp; Reconstructing the IDs</p>
 <h2 class="font-serif tracking-tight text-5xl sm:text-6xl my-5">Which digit belongs?</h2>
 <div class="text-lg leading-relaxed space-y-5">
 <p>Each of the ten digits leads to a different artist. Select a name to open a museum record with its full ID. Some credits describe a style, source or workshop. The number alone can’t tell you who made the work.</p>

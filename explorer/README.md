@@ -13,4 +13,4 @@ npm test
 
 The Python script checks the CSV hash and builds a compressed index of 304,000 credited objects. The build type-checks the TypeScript, compiles Tailwind, embeds fonts and their notices, and renders the poster. The browser tests exercise all ten digits, search, filtering, pagination and automated accessibility checks at three widths. The local screenshots help inspect any failures. Browser and compression versions can affect the exact output bytes.
 
-For the main page and social image, run `node lead.mjs` after npm ci. This browser check writes local proof screenshots in this directory.
+For the main page and social image, run `node lead.mjs` after npm ci. The page embeds 417 rows from the [grouping test](../keys/grouping/README.md). The browser check verifies the three counts and tests navigation by touch or mouse and keyboard. It writes local proof screenshots in this directory.

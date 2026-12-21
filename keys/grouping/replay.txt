@@ -1,0 +1,28 @@
+Python 3.14.7, pandas 3.1.2
+early: 10 files, 422 rows
+  162290_ranson_pierre.csv  2
+  162291_raphael_raffaello_s.csv  22
+  162292_rateau_armand-alber.csv  2
+  162293_rauschenberg_robert.csv  8
+  162294_ray_charles.csv  2
+  162295_redon_odilon.csv  35
+  162296_reinhardt_ad.csv  3
+  162297_rembrandt_rembrandt.csv  327
+  162298_remenick_seymour.csv  1
+  162299_remington_frederic.csv  20
+late: 1 files, 422 rows
+  16229_remington_frederic.csv  422
+control: 10 files, 422 rows
+  162290_ranson_pierre.csv  2
+  162291_raphael_raffaello_s.csv  22
+  162292_rateau_armand-alber.csv  2
+  162293_rauschenberg_robert.csv  8
+  162294_ray_charles.csv  2
+  162295_redon_odilon.csv  35
+  162296_reinhardt_ad.csv  3
+  162297_rembrandt_rembrandt.csv  327
+  162298_remenick_seymour.csv  1
+  162299_remington_frederic.csv  20
+december: 1 files, 417 rows
+  16229_remington_frederic.csv  417
+Confirmed all ten original file names, memberships and row orders in the control.

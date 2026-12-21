@@ -14,6 +14,10 @@ Download the repository and open `keys/Explore.html` in a modern browser. All 30
 
 [CSV number 16229](https://kapersky1337.github.io/the-missing-digit/keys/Explore.html?csv=16229) covers 417 records. [Object 16229](https://kapersky1337.github.io/the-missing-digit/keys/Explore.html?object=16229) is a separate work by Albert Bierstadt. The search lets you check either field or both.
 
+## A file named for Remington
+
+I ran an open-source grouping tool on these 417 rows. It produced one file named for Frederic Remington. Eight rows named him and 329 named Rembrandt, including qualified credits. [Inspect each object](https://kapersky1337.github.io/the-missing-digit/#file) or [run the comparison on both historical exports](keys/grouping/README.md).
+
 ## The evidence
 
 On June 14, 2021, The Met published two exports containing the same 476,014 objects in the same order. A single line reproduces what happened to **all 273,831 populated cells** in the constituent ID field.
