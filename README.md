@@ -12,6 +12,8 @@ In The Metropolitan Museum of Art’s public CSV, Raphael and Rembrandt share th
 
 Download the repository and open `keys/Explore.html` in a modern browser. All 304,000 records with credits are embedded. Try object `35` to see a designer and a manufacturer, or `447051` for three credits on one work. Only the links to outside sources need a connection.
 
+[CSV number 16229](https://kapersky1337.github.io/the-missing-digit/keys/Explore.html?csv=16229) covers 417 records. [Object 16229](https://kapersky1337.github.io/the-missing-digit/keys/Explore.html?object=16229) is a separate work by Albert Bierstadt. The search lets you check either field or both.
+
 ## The evidence
 
 On June 14, 2021, The Met published two exports containing the same 476,014 objects in the same order. A single line reproduces what happened to **all 273,831 populated cells** in the constituent ID field.

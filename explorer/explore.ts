@@ -48,6 +48,16 @@ async function init() {
     get("digits").append(b);
   }
   const normalized = names.map(key);
+  const params = new URLSearchParams(location.search);
+  let scope = "csv";
+  for (const field of ["csv", "object", "both"]) {
+    const value = params.get(field);
+    if (value && /^\d+$/.test(value)) {
+      input.value = value;
+      scope = field;
+      break;
+    }
+  }
   let hits: Row[] = [];
   let loaded = 0;
   function show() {
@@ -123,8 +133,8 @@ async function init() {
   }
   function search() {
     const q = key(input.value);
-    const include = normalized.map((n) => n.includes(q));
     const numeric = /^\d+$/.test(q);
+    const include = numeric ? [] : normalized.map((n) => n.includes(q));
     hits = rows.filter(
       ([oid, ids, t, , kind]) =>
         (filter.value === "all" || kind === Number(filter.value)) &&
@@ -133,13 +143,30 @@ async function init() {
             ? String(oid) === q || q === t
             : ids.some((a) => include[a]))),
     );
-    if (numeric)
+    get("scope").hidden = !numeric;
+    if (numeric) {
+      const csv = hits.filter((r) => r[2] === q);
+      const object = hits.filter((r) => String(r[0]) === q);
+      for (const [field, label, matches] of [
+        ["both", "Both", hits],
+        ["csv", "CSV number", csv],
+        ["object", "Object ID", object],
+      ] as const) {
+        get(field).textContent = label + " · " + matches.length.toLocaleString("en-US");
+        get(field).setAttribute("aria-pressed", String(field === scope));
+        if (field === scope) hits = matches;
+      }
       hits.sort(
         (a, b) =>
           Number(String(b[0]) === q) - Number(String(a[0]) === q) ||
           a[3].localeCompare(b[3]) ||
           a[0] - b[0],
       );
+    }
+    if (location.protocol === "https:" || location.protocol === "http:") {
+      const query = numeric ? "?" + scope + "=" + q : "";
+      history.replaceState(null, "", location.pathname + query + location.hash);
+    }
     if (q === "16229" || q === "16194") {
       const first = new Map<string, Row>();
       for (const row of hits)
@@ -155,8 +182,15 @@ async function init() {
   let timer = 0;
   input.oninput = () => {
     clearTimeout(timer);
+    scope = "both";
     timer = window.setTimeout(search, 80);
   };
+  for (const field of ["csv", "object", "both"]) {
+    get(field).onclick = () => {
+      scope = field;
+      search();
+    };
+  }
   filter.onchange = search;
   more.onclick = show;
   get("samples")
@@ -165,6 +199,7 @@ async function init() {
       (b) =>
         (b.onclick = () => {
           filter.value = "all";
+          scope = b.dataset.scope || "object";
           input.value = b.dataset.query || "";
           search();
         }),

@@ -106,12 +106,23 @@
         >
       </div>
       <div
+        class="mb-4 flex gap-1 flex-wrap font-medium text-sm [&_button]:rounded [&_button]:py-2 [&_button]:px-3 [&_button[aria-pressed=true]]:bg-[#2b2621] [&_button[aria-pressed=true]]:text-white"
+        id="scope"
+        role="group"
+        aria-label="Where to match the number"
+        hidden
+      >
+        <button id="both">Both</button>
+        <button id="csv">CSV number</button>
+        <button id="object">Object ID</button>
+      </div>
+      <div
         class="flex gap-2 flex-wrap [&_button]:py-2 [&_button]:px-3 [&_button]:rounded [&_button]:bg-[#e8e1d4] [&_button]:text-sm [&_button:hover]:bg-[#dbc9b0]"
         id="samples"
       >
-        <button data-query="16229">Ten artists</button
+        <button data-query="16229" data-scope="csv">Ten artists</button
         ><button data-query="35">Tiffany &amp; Co.</button
-        ><button data-query="16194">Van Gogh &amp; Givenchy</button
+        ><button data-query="16194" data-scope="csv">Van Gogh &amp; Givenchy</button
         ><button data-query="12023">Piping Pan</button
         ><button data-query="447051">Mughal manuscript</button
         ><button data-query="Parmigianino">Parmigianino</button>

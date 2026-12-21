@@ -17,6 +17,14 @@ try {
     await page.evaluate(() => document.fonts.ready);
     await page.screenshot({ path: "explore" + width + ".png" });
     const title = () => page.locator("article").first().innerText();
+    assert.match(await page.innerText("#status"), /of 417 records/);
+    assert.match(await page.innerText("#both"), /418$/);
+    await page.click("#object");
+    assert.equal(await page.locator("article").count(), 1);
+    assert.match(await title(), /Bierstadt/);
+    await page.click("#both");
+    assert.match(await page.innerText("#status"), /of 418 records/);
+    await page.click("#csv");
     const log = async () =>
       console.log(
         await page.innerText("#status"),
@@ -61,6 +69,7 @@ try {
       { timeout: 3000 },
     );
     await page.selectOption("#filter", "all");
+    assert.equal(await page.locator("#scope").isVisible(), false);
     assert((await page.innerText("#status")).includes("304,000"));
     await page.fill("#q", "zqxjqxyz");
     await page.waitForFunction(
@@ -79,6 +88,12 @@ try {
     );
     console.log("a11y", issues);
     assert.deepEqual(issues, []);
+    await page.goto(page.url().split("?")[0] + "?object=16229");
+    await page.waitForSelector("article");
+    assert.match(await title(), /Bierstadt/);
+    await page.goto(page.url().split("?")[0] + "?csv=16229");
+    await page.waitForSelector("article");
+    assert.match(await page.innerText("#status"), /of 417 records/);
     assert.deepEqual(errors, []);
     await page.close();
   }
