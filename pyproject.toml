@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "met-csv-guard"
+version = "0.1.0"
+license = "MIT"
+description = "Check Metropolitan Museum of Art CSV exports for damaged constituent identifiers"
+readme = "CLI.md"
+authors = [{ name = "Zeel Patel" }]
+requires-python = ">=3.11"
+dependencies = []
+keywords = ["open-data", "museum", "csv", "data-quality"]
+classifiers = [
+  "Environment :: Console",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Scientific/Engineering :: Information Analysis",
+]
+
+[project.scripts]
+met-csv-guard = "met_csv_guard.guard:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["met_csv_guard"]

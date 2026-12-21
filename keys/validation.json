@@ -1,0 +1,59 @@
+{
+  "api_seed_objects": 2250,
+  "counts": {
+    "all": {
+      "sampled": 800,
+      "proposed": 637,
+      "multiset_matches": 637,
+      "same_raw_order": 538,
+      "unique_name_order_matches": 633,
+      "abstained": 163,
+      "different_raw_order": 99,
+      "ambiguous_name_order": 4
+    },
+    "single": {
+      "sampled": 400,
+      "proposed": 311,
+      "multiset_matches": 311,
+      "same_raw_order": 311,
+      "unique_name_order_matches": 311,
+      "abstained": 89
+    },
+    "multiple": {
+      "sampled": 400,
+      "proposed": 326,
+      "multiset_matches": 326,
+      "same_raw_order": 227,
+      "unique_name_order_matches": 322,
+      "abstained": 74,
+      "different_raw_order": 99,
+      "ambiguous_name_order": 4
+    },
+    "sequence_unseen_in_seeds": {
+      "sampled": 564,
+      "proposed": 401,
+      "multiset_matches": 401,
+      "same_raw_order": 328,
+      "unique_name_order_matches": 398,
+      "abstained": 163,
+      "different_raw_order": 73,
+      "ambiguous_name_order": 3
+    },
+    "every_credit_unseen_in_seeds": {
+      "sampled": 163,
+      "proposed": 42,
+      "multiset_matches": 42,
+      "same_raw_order": 37,
+      "unique_name_order_matches": 42,
+      "abstained": 121,
+      "different_raw_order": 5
+    }
+  },
+  "ambiguous_objects": [
+    80963,
+    98776,
+    134134,
+    185045
+  ],
+  "mismatching_objects": []
+}

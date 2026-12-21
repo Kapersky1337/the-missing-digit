@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>The missing digit · Zeel Patel</title>
+    <style>
+      @@STYLES@@;
+    </style>
+  </head>
+  <body
+    class="bg-[#f6f2e9] text-[#23211f] font-sans antialiased [&_a]:underline [&_a]:underline-offset-4 [&_button]:cursor-pointer"
+  >
+    <main class="max-w-5xl mx-auto px-5 sm:px-12">
+      <header
+        class="flex justify-between gap-5 items-center border-b border-black/20 py-6 mb-12"
+      >
+        <strong class="text-xl tracking-tight whitespace-nowrap"
+          >Zeel Patel</strong
+        ><span class="text-right text-xs font-mono uppercase tracking-widest"
+          >New York · 14 Dec 2026 export</span
+        >
+      </header>
+      <div
+        class="grid lg:grid-cols-[1.1fr_1fr] gap-6 lg:gap-8 items-center mb-8"
+      >
+        <div>
+          <h1
+            class="font-serif text-[clamp(3rem,6vw,5.25rem)] leading-[1] tracking-[-0.04em] mb-5"
+          >
+            The missing <i class="text-[#904324]">digit.</i>
+          </h1>
+          <p class="text-lg max-w-2xl leading-relaxed">
+            Ten artists share the number 16229 in The Met’s public download. In
+            the museum’s API, one more digit separates them. Choose that digit
+            to see who appears.
+          </p>
+        </div>
+        <section
+          aria-label="Ten distinct artist IDs"
+          class="bg-[#2b2621] text-[#faf6ed] rounded-lg p-5 sm:p-7"
+        >
+          <div class="flex items-center justify-between">
+            <div class="font-mono text-4xl sm:text-5xl tracking-tight">
+              16229<span class="text-[#ffbc8d]" id="digit">7</span>
+            </div>
+            <a
+              href="https://collectionapi.metmuseum.org/public/collection/v1/objects/438379"
+              class="text-[13px] underline text-[#ffcfad]"
+              id="proof"
+              target="_blank"
+              rel="noopener"
+              >API proof ↗</a
+            >
+          </div>
+          <div
+            class="text-2xl sm:text-3xl mt-3 mb-5 tracking-tight"
+            aria-live="polite"
+            id="artist"
+          >
+            Rembrandt
+          </div>
+          <div
+            class="grid grid-cols-5 sm:grid-cols-10 gap-1.5 [&_button]:rounded [&_button]:bg-white/10 [&_button]:py-2 [&_button]:font-mono [&_button[aria-pressed=true]]:bg-[#ffbc8d] [&_button[aria-pressed=true]]:text-[#2b2621] [&_button:hover]:bg-white/20"
+            role="group"
+            aria-label="Choose the final digit"
+            id="digits"
+          ></div>
+        </section>
+      </div>
+      <div class="border-t border-black/20 pt-6">
+        <h2 class="font-serif text-4xl tracking-tight mb-2">
+          Look up a credit
+        </h2>
+        <p class="text-base max-w-2xl leading-relaxed">
+          Using other credits and a 2021 copy of the catalogue, I found
+          candidate IDs for 289,613 of the 304,000 credited objects. Search all
+          of them here.
+        </p>
+      </div>
+      <div class="mt-8 mb-4 flex flex-wrap gap-3">
+        <label class="flex-1 min-w-0 grow basis-80">
+          <span class="block text-sm font-semibold mb-1.5"
+            >Artist, object ID or CSV number</span
+          ><input
+            type="search"
+            id="q"
+            value="16229"
+            class="w-full py-3 px-4 border border-black/40 bg-white rounded text-base"
+            disabled
+        /></label>
+        <label class="grow sm:grow-0"
+          ><span class="block text-sm font-semibold mb-1.5">Show</span
+          ><select
+            id="filter"
+            class="w-full rounded h-[50px] bg-transparent text-base border border-black/40 px-3"
+          >
+            <option value="all">All results</option>
+            <option value="3">API match</option>
+            <option value="1">Known credits</option>
+            <option value="2">Inferred</option>
+            <option value="4">2021 · Same object</option>
+            <option value="5">2021 · Same credits</option>
+            <option value="0">Unresolved</option>
+          </select></label
+        >
+      </div>
+      <div
+        class="flex gap-2 flex-wrap [&_button]:py-2 [&_button]:px-3 [&_button]:rounded [&_button]:bg-[#e8e1d4] [&_button]:text-sm [&_button:hover]:bg-[#dbc9b0]"
+        id="samples"
+      >
+        <button data-query="16229">Ten artists</button
+        ><button data-query="35">Tiffany &amp; Co.</button
+        ><button data-query="16194">Van Gogh &amp; Givenchy</button
+        ><button data-query="12023">Piping Pan</button
+        ><button data-query="447051">Mughal manuscript</button
+        ><button data-query="Parmigianino">Parmigianino</button>
+      </div>
+      <details class="mt-6 text-[15px] leading-relaxed">
+        <summary class="cursor-pointer font-medium">
+          What happened on June 14, 2021?
+        </summary>
+        <p class="max-w-2xl mt-3">
+          At
+          <a
+            href="https://github.com/metmuseum/openaccess/commit/117ac604063d2ec5beef39bff30f5da588f87077"
+            >12:05 UTC</a
+          >, object 35 had two numbers, 1083 and 162539, separated by a vertical
+          bar. At
+          <a
+            href="https://github.com/metmuseum/openaccess/commit/26f972959e9555e6eb6ce6a7d8109af23eb56a28"
+            >22:20 UTC</a
+          >, the file read 108316253. I found the same change in all 273,831
+          populated fields between those exports. Try 35 here to check a current
+          example. It’s the export field that changed. The museum still
+          distinguishes the artists.
+        </p>
+      </details>
+      <p id="status" class="mt-8 mb-3 text-sm font-medium" aria-live="polite">
+        Unpacking the local catalogue…
+      </p>
+      <section id="results" class="border-t border-black/40"></section>
+      <button
+        class="my-6 bg-[#312b24] rounded text-white py-3 px-5"
+        id="more"
+        hidden
+      >
+        Show 30 more
+      </button>
+      <footer
+        class="border-t border-black/20 pt-6 mt-8 mb-20 text-[15px] leading-relaxed space-y-3"
+      >
+        <p>
+          <b>API match</b> means this object’s proposed numbers match the saved
+          API numbers, ignoring order. <b>Known credits</b> means each credit’s
+          identity was anchored by an API record, possibly a different one.
+          <b>Inferred</b> uses at least one ID reconstructed from other rows.
+          <b>Unresolved</b> means the method abstained.
+        </p>
+        <p>
+          <b>2021 · Same object</b> means the object number, artist names and
+          truncated digits match an
+          <a
+            href="https://github.com/metmuseum/openaccess/commit/117ac604063d2ec5beef39bff30f5da588f87077"
+            >intact historical export</a
+          >. <b>2021 · Same credits</b> relies on another object with the same
+          artist names, bios, external links and truncated number. Historical
+          IDs can change. The API label takes precedence when available.
+        </p>
+        <p>
+          The list follows the CSV display order. The same artist may have more
+          than one name. Numbers are identifiers, never proof that an artist
+          made a particular work. Follow the object link to see roles,
+          qualifications and full attributions. The original CSV and museum
+          records remain unchanged.
+        </p>
+        <p>
+          Independent adaptation of
+          <a
+            href="https://github.com/metmuseum/openaccess/commit/db75f3399deff7274a286bee74f7eb966af0411a"
+            >The Met’s Open Access CSV</a
+          >
+          and <a href="https://metmuseum.github.io/">Collection API</a> (CC0).
+          This page searches locally. The links to the museum require a
+          connection.
+        </p>
+      </footer>
+    </main>
+    <script type="application/octet-stream" id="db">
+      @@DB@@
+    </script>
+    <script>
+      @@JS@@
+    </script>
+  </body>
+</html>

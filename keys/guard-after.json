@@ -1,0 +1,27 @@
+{
+  "counts": {
+    "objects": 476014,
+    "credits_present": 273831,
+    "comparable": 273831,
+    "objects_flagged": 273831,
+    "exact_digit_loss": 273831,
+    "different_credit_counts": 93449
+  },
+  "examples": {
+    "exact_digit_loss": [
+      "1",
+      "2",
+      "10",
+      "11",
+      "12"
+    ],
+    "different_credit_counts": [
+      "35",
+      "120",
+      "121",
+      "239",
+      "240"
+    ]
+  },
+  "passed": false
+}

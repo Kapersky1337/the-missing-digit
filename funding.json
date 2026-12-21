@@ -1,0 +1,59 @@
+{
+  "$schema": "https://fundingjson.org/schema/v1.1.1.json",
+  "version": "v1.1.1",
+  "entity": {
+    "type": "individual",
+    "role": "maintainer",
+    "name": "Zeel Patel",
+    "email": "isamp100@gmail.com",
+    "description": "I build tools for checking the reliability of public collections data.",
+    "webpageUrl": {
+      "url": "https://github.com/Kapersky1337/the-missing-digit"
+    }
+  },
+  "projects": [
+    {
+      "guid": "missing-digit",
+      "name": "The missing digit",
+      "description": "An offline release check for damaged artist IDs, with a reproducible audit of The Met and tests on India-tagged works.",
+      "webpageUrl": {
+        "url": "https://github.com/Kapersky1337/the-missing-digit"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/Kapersky1337/the-missing-digit"
+      },
+      "licenses": [
+        "MIT"
+      ],
+      "tags": [
+        "open-data",
+        "museums",
+        "python",
+        "data-quality"
+      ]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "project-grant",
+        "type": "other",
+        "description": "Contact the maintainer about a milestone-based project grant."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "museum-audit-india",
+        "status": "active",
+        "name": "One year of catalogue checks",
+        "amount": 360000,
+        "currency": "INR",
+        "description": "I will maintain the open CSV audit from India for 240 hours over one year. Months 1–3 (INR 90,000): ship tested India fixtures and package the CLI. Months 4–6 (INR 120,000): freeze and publish 100 fresh India predictions, errors and omissions. Months 7–12 (INR 150,000): check three releases and seek two independent reproductions. I am available for periodic check-ins and will run one public clinic or walkthrough per quarter. See India.md.",
+        "frequency": "one-time",
+        "channels": [
+          "project-grant"
+        ]
+      }
+    ]
+  }
+}

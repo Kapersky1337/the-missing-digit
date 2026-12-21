@@ -1,0 +1,84 @@
+{
+  "title": "Whose signature?",
+  "author": "Zeel Patel",
+  "snapshot": "db75f3399deff7274a286bee74f7eb966af0411a",
+  "csvObjectsInThreeGroups": 205,
+  "affected": 35,
+  "links": 70,
+  "both": 7,
+  "artistMirrors": 3,
+  "roles": {
+    "Artist": 4,
+    "Sitter": 7,
+    "Subject": 17,
+    "Dedicatee": 7
+  },
+  "families": [
+    {
+      "older": "Augustus Saint-Gaudens",
+      "younger": "Louis Saint-Gaudens",
+      "person": 3352,
+      "from": [
+        "Q770625",
+        "500124332"
+      ],
+      "to": [
+        "Q6688118",
+        "500029481"
+      ],
+      "affected": 3,
+      "both": [],
+      "control": 9163,
+      "example": 12022,
+      "olderArt": "art/9163.jpg",
+      "youngerArt": "art/12022.jpg"
+    },
+    {
+      "older": "Charles II of England",
+      "younger": "James II of England",
+      "person": 166332,
+      "from": [
+        "Q122553",
+        "500247094"
+      ],
+      "to": [
+        "Q126188",
+        "500253666"
+      ],
+      "affected": 9,
+      "both": [
+        333791,
+        788216,
+        888151,
+        888265,
+        953666,
+        953669
+      ],
+      "control": 360641,
+      "example": 361554,
+      "olderArt": "art/360641.jpg",
+      "youngerArt": "art/361554.jpg"
+    },
+    {
+      "older": "George IV of the United Kingdom",
+      "younger": "William IV",
+      "person": 166343,
+      "from": [
+        "Q130586",
+        "500234768"
+      ],
+      "to": [
+        "Q130822",
+        "500373195"
+      ],
+      "affected": 23,
+      "both": [
+        814479
+      ],
+      "control": 391905,
+      "example": 736671,
+      "olderArt": "art/391905.jpg",
+      "youngerArt": "art/736671.jpg"
+    }
+  ]
+}

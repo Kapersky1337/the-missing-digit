@@ -1,0 +1,174 @@
+{
+  "Q770625": {
+    "label": "Augustus Saint-Gaudens",
+    "revision": 2576727414,
+    "wikidataSource": "https://www.wikidata.org/wiki/Special:EntityData/Q770625.json",
+    "ulan": "500124332",
+    "years": [
+      "1848",
+      "1907"
+    ],
+    "siblings": [
+      "Q6688118"
+    ],
+    "gettyLabel": "Saint-Gaudens, Augustus",
+    "gettySource": "https://vocab.getty.edu/ulan/500124332.json",
+    "gettyYears": [
+      "1848",
+      "1907"
+    ],
+    "gettySiblings": [
+      "500029481"
+    ]
+  },
+  "Q6688118": {
+    "label": "Louis Saint-Gaudens",
+    "revision": 2579243821,
+    "wikidataSource": "https://www.wikidata.org/wiki/Special:EntityData/Q6688118.json",
+    "ulan": "500029481",
+    "years": [
+      "1854",
+      "1913"
+    ],
+    "siblings": [
+      "Q770625"
+    ],
+    "gettyLabel": "Saint-Gaudens, Louis",
+    "gettySource": "https://vocab.getty.edu/ulan/500029481.json",
+    "gettyYears": [
+      "1854",
+      "1913"
+    ],
+    "gettySiblings": [
+      "500124332"
+    ]
+  },
+  "Q122553": {
+    "label": "Charles II of England",
+    "revision": 2583945723,
+    "wikidataSource": "https://www.wikidata.org/wiki/Special:EntityData/Q122553.json",
+    "ulan": "500247094",
+    "years": [
+      "1630",
+      "1685"
+    ],
+    "siblings": [
+      "Q126188",
+      "Q2152773",
+      "Q230921",
+      "Q236930",
+      "Q2561668",
+      "Q3307463"
+    ],
+    "gettyLabel": "Charles II, King of England and Scotland",
+    "gettySource": "https://vocab.getty.edu/ulan/500247094.json",
+    "gettyYears": [
+      "1630",
+      "1685"
+    ],
+    "gettySiblings": [
+      "500253666"
+    ]
+  },
+  "Q126188": {
+    "label": "James II of England",
+    "revision": 2584646743,
+    "wikidataSource": "https://www.wikidata.org/wiki/Special:EntityData/Q126188.json",
+    "ulan": "500253666",
+    "years": [
+      "1633",
+      "1701"
+    ],
+    "siblings": [
+      "Q122553",
+      "Q2152773",
+      "Q230921",
+      "Q236930",
+      "Q2561668",
+      "Q3307463",
+      "Q75381673",
+      "Q75381676"
+    ],
+    "gettyLabel": "James II, King of England",
+    "gettySource": "https://vocab.getty.edu/ulan/500253666.json",
+    "gettyYears": [
+      "1633",
+      "1701"
+    ],
+    "gettySiblings": [
+      "500247094"
+    ]
+  },
+  "Q130586": {
+    "label": "George IV of the United Kingdom",
+    "revision": 2580963748,
+    "wikidataSource": "https://www.wikidata.org/wiki/Special:EntityData/Q130586.json",
+    "ulan": "500234768",
+    "years": [
+      "1762",
+      "1830"
+    ],
+    "siblings": [
+      "Q130822",
+      "Q157009",
+      "Q162302",
+      "Q2013921",
+      "Q213573",
+      "Q2140119",
+      "Q234482",
+      "Q236586",
+      "Q241233",
+      "Q257227",
+      "Q257604",
+      "Q313771",
+      "Q375467",
+      "Q57536"
+    ],
+    "gettyLabel": "George IV, King of Great Britain",
+    "gettySource": "https://vocab.getty.edu/ulan/500234768.json",
+    "gettyYears": [
+      "1762",
+      "1830"
+    ],
+    "gettySiblings": [
+      "500087945",
+      "500373195"
+    ]
+  },
+  "Q130822": {
+    "label": "William IV",
+    "revision": 2575031521,
+    "wikidataSource": "https://www.wikidata.org/wiki/Special:EntityData/Q130822.json",
+    "ulan": "500373195",
+    "years": [
+      "1765",
+      "1837"
+    ],
+    "siblings": [
+      "Q130586",
+      "Q157009",
+      "Q162302",
+      "Q2013921",
+      "Q213573",
+      "Q2140119",
+      "Q234482",
+      "Q236586",
+      "Q241233",
+      "Q257227",
+      "Q257604",
+      "Q313771",
+      "Q375467",
+      "Q57536"
+    ],
+    "gettyLabel": "William IV, King of Great Britain",
+    "gettySource": "https://vocab.getty.edu/ulan/500373195.json",
+    "gettyYears": [
+      "1765",
+      "1837"
+    ],
+    "gettySiblings": [
+      "500087945",
+      "500234768"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "samples": {
+    "India": {
+      "n": 100,
+      "match": 64,
+      "abstain": 36
+    },
+    "India_plus_archive": {
+      "n": 100,
+      "match": 92,
+      "abstain": 8
+    },
+    "inferred": {
+      "n": 400,
+      "match": 400
+    },
+    "anchor": {
+      "n": 400,
+      "match": 400
+    },
+    "holdout_plus_archive": {
+      "n": 800,
+      "match": 752,
+      "abstain": 48
+    },
+    "supplement_only_in_holdout": {
+      "n": 115,
+      "match": 115
+    }
+  },
+  "disagreements": []
+}

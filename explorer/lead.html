@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ten artists. One number. — Zeel Patel</title>
+<meta name="description" content="One missing digit puts Raphael, Rembrandt and eight other artists under 16229. Compare The Met’s files and search 304,000 credits.">
+<meta property="og:title" content="Ten artists. One number.">
+<meta property="og:description" content="A lost digit in The Met’s open data. An investigation by Zeel Patel.">
+<meta property="og:image" content="https://kapersky1337.github.io/the-missing-digit/cover.jpg">
+<meta property="og:image:alt" content="Two portraits linked to different artists appear with the same five digits in the download.">
+<meta property="og:url" content="https://kapersky1337.github.io/the-missing-digit/"><meta name="twitter:card" content="summary_large_image">
+<style>@@STYLES@@</style></head>
+<body class="bg-[#f5f1e8] text-[#28211b] font-sans antialiased [&_a]:underline-offset-4 [&_a:hover]:underline [&_button]:cursor-pointer">
+<main class="max-w-7xl px-5 sm:px-12 mx-auto">
+<header class="border-b border-[#393024]/30 py-5 flex justify-between items-center gap-4">
+<span class="text-xl font-semibold tracking-tight">Zeel Patel</span><nav class="flex items-center gap-4 sm:gap-8 text-sm"><a href="#proof" class="hidden sm:block">Evidence</a><a href="https://github.com/Kapersky1337/the-missing-digit">Code ↗</a><a href="keys/Explore.html" class="font-semibold">Search the data ↗</a></nav>
+</header>
+<section class="grid lg:grid-cols-[.94fr_1.1fr] gap-7 lg:gap-14 items-center py-9 lg:py-16">
+<div>
+<p class="text-[12px] tracking-widest text-[#774128] uppercase font-mono">New York · 14 December 2026 export</p>
+<h1 class="text-[clamp(4rem,8.1vw,7.5rem)] font-serif leading-[.93] tracking-[-.04em] my-6">Ten artists.<br><i class="text-[#943817]">One number.</i></h1>
+<p class="text-lg sm:text-xl leading-relaxed max-w-lg">Raphael and Rembrandt share an ID in The Met’s public download. In the museum’s own API, a single digit separates them.</p>
+<div class="mt-6 flex items-center flex-wrap gap-4"><button id="restore" class="px-5 py-3 rounded bg-[#2b241d] text-white font-medium transition-colors hover:bg-[#91381c]" aria-pressed="false">Reveal the missing digit</button><a class="text-sm underline" href="#ten">See all ten</a></div>
+</div>
+<div class="grid grid-cols-2 gap-2 sm:gap-4" id="portraits">
+<figure><a href="https://www.metmuseum.org/art/collection/search/437373"><img width="485" height="625" alt="A portrait of Giuliano de’ Medici in a dark coat" class="w-full aspect-[4/5] object-cover" src="art/437373.jpg"></a>
+<figcaption class="text-base sm:text-xl leading-tight mt-3"><small class="block text-[13px] mb-1">Workshop (?) of</small>Raphael</figcaption><a class="block mt-3 font-mono tracking-tight text-[clamp(1.6rem,3vw,2.6rem)]" href="https://collectionapi.metmuseum.org/public/collection/v1/objects/437373">16229<span class="text-[#9b3719] bg-[#eed8c4] px-1" data-digit="1">?</span></a></figure>
+<figure><a href="https://www.metmuseum.org/art/collection/search/438379"><img width="542" height="624" alt="Young Woman with a Red Necklace" class="w-full aspect-[4/5] object-cover" src="art/438379.jpg"></a>
+<figcaption class="text-base sm:text-xl leading-tight mt-3"><small class="block text-[13px] mb-1">Style of</small>Rembrandt</figcaption><a class="block mt-3 font-mono tracking-tight text-[clamp(1.6rem,3vw,2.6rem)]" href="https://collectionapi.metmuseum.org/public/collection/v1/objects/438379">16229<span class="text-[#9b3719] bg-[#eed8c4] px-1" data-digit="7">?</span></a></figure>
+<p class="col-span-2 text-[13px] text-[#6c5240]" aria-live="polite" id="caption">CSV · The question mark shows where the number ends early.</p>
+</div></section>
+<section class="border-y border-black/25 grid gap-8 lg:gap-16 lg:grid-cols-2 py-12 sm:py-20" id="proof">
+<div><p class="uppercase text-xs font-mono tracking-widest text-[#774128]">01 &nbsp; / &nbsp; The evidence</p>
+<h2 class="font-serif tracking-tight text-5xl sm:text-6xl my-5">Ten hours apart.</h2>
+<div class="text-lg leading-relaxed space-y-4 max-w-xl">
+<p>I found two exports published on June 14, 2021. Same 476,014 objects. Same order. Look at <a class="underline" href="https://www.metmuseum.org/art/collection/search/35">object 35</a>, which credits Paulding Farnham and Tiffany &amp; Co.</p>
+<p>The second file lost the separator and the last digit. I applied that rule to every populated constituent field in the first file. It reproduced <b>all 273,831</b> values in the second.</p>
+<p class="text-base">These files document a recurrence. Six examples show the same symptom as early as September 2020. The museum’s object pages still distinguish the artists.</p>
+</div></div>
+<div class="bg-[#2d2823] text-[#faf6ef] p-5 sm:p-9 rounded-lg my-auto">
+<p class="uppercase font-mono text-[#e0d3be] tracking-widest text-xs">Constituent ID · object 35</p>
+<a class="block mt-8 text-sm underline" href="https://github.com/metmuseum/openaccess/commit/117ac604063d2ec5beef39bff30f5da588f87077">12:05 UTC · First release ↗</a>
+<p class="font-mono text-[clamp(1.55rem,4vw,3.1rem)] mt-2">1083<b class="text-[#ffc39a]">|</b>16253<b class="text-[#ffc39a]">9</b></p>
+<a class="block mt-6 border-t border-white/20 pt-6 text-sm underline" href="https://github.com/metmuseum/openaccess/commit/26f972959e9555e6eb6ce6a7d8109af23eb56a28">22:20 UTC · Second release ↗</a>
+<p class="font-mono text-[clamp(1.55rem,4vw,3.1rem)] mt-2">108316253</p>
+<a class="block mt-8 text-[#ffc39a] font-medium" href="https://github.com/Kapersky1337/the-missing-digit/tree/main/keys/history">Inspect 298 versions of the file ↗</a></div>
+</section>
+<section id="ten" class="grid lg:grid-cols-2 gap-8 lg:gap-16 py-12 sm:py-20"><div><p class="uppercase text-xs font-mono tracking-widest text-[#774128]">02 &nbsp; / &nbsp; Reconstructing the IDs</p>
+<h2 class="font-serif tracking-tight text-5xl sm:text-6xl my-5">Which digit belongs?</h2>
+<div class="text-lg leading-relaxed space-y-5">
+<p>Each of the ten digits leads to a different artist. Select a name to open a museum record with its full ID. Some credits describe a style, source or workshop. The number alone can’t tell you who made the work.</p>
+<p>On a work with several credits, the missing digit affects the last artist. If that artist comes first on another work, the missing digit can survive there.</p>
+<p>I combined those clues with the museum’s API and an earlier export. That gave me candidates for <b>289,613 of 304,000</b> credited objects. I left the other 14,387 blank.</p>
+<a class="inline-block bg-[#943817] rounded px-5 py-3 text-white font-medium text-base" href="keys/Explore.html">Search 304,000 objects ↗</a>
+</div></div>
+<div id="names">@@NAMES@@</div></section>
+<section class="border-t border-black/25 py-10 grid lg:grid-cols-2 gap-6 lg:gap-16 text-base leading-relaxed">
+<div><h2 class="font-serif text-4xl mb-4">How many held up?</h2><p>I set aside 800 objects from the API examples. The combined method proposed IDs for 752. Every proposal matched the IDs in the API, including duplicates, ignoring order. The remaining 48 were unresolved. This sample helped develop the method.</p></div>
+<div><p>For a second test, I froze the new predictions before fetching any answers. All 800 proposals across two groups of distinct ID sequences matched. Among 100 further objects tagged India, 64 initial proposals matched and 36 were left blank.</p><p class="mt-4"><a class="underline" href="https://github.com/Kapersky1337/the-missing-digit/tree/main/keys">Methods, tests and limitations</a> · <a class="underline" href="Ten%20artists.png">Poster</a></p></div>
+</section>
+<footer class="border-t border-black/25 flex flex-wrap gap-5 justify-between items-start py-8 mb-6 text-sm"><p class="max-w-prose leading-relaxed">Independent research by Zeel Patel. Images and collection records courtesy of The Metropolitan Museum of Art, New York, CC0. <a class="underline" href="https://github.com/Kapersky1337/the-missing-digit/blob/main/SOURCES.md">Sources</a></p><button id="copy" class="border border-black/40 rounded py-2 px-4" aria-live="polite">Copy story link</button></footer>
+</main><script>@@JS@@</script></body></html>

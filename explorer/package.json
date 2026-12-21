@@ -1,0 +1,25 @@
+{
+  "name": "missing-digit-explorer",
+  "version": "1.0.0",
+  "description": "Offline studies and launch graphic by Zeel Patel",
+  "scripts": {
+    "test": "node test-explore.mjs",
+    "build": "node explorer.mjs && node card.mjs"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@fontsource/instrument-serif": "^5.3.1",
+    "@tailwindcss/cli": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "playwright": "^1.66.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2"
+  },
+  "devDependencies": {
+    "axe-core": "^4.14.1"
+  },
+  "private": true
+}

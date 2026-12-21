@@ -1,0 +1,23 @@
+{
+  "objects": 304000,
+  "multiple": 104648,
+  "single_tokens": 10307,
+  "tokens_multiple_names": 6192,
+  "single_rows_with_shared_name_key": 170809,
+  "api_seeds": 0,
+  "anchored_signatures": 0,
+  "signatures": 63805,
+  "reconstructed": 199647,
+  "omitted": 104353,
+  "basis": {
+    "inferred": 199647
+  },
+  "validation": {
+    "single_explained": 400,
+    "single_agree": 248,
+    "single_abstain": 152,
+    "multiple_explained": 400,
+    "multiple_agree": 293,
+    "multiple_abstain": 107
+  }
+}
