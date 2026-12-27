@@ -4,6 +4,8 @@
 
 [See the interactive investigation](https://kapersky1337.github.io/the-missing-digit/) · [Search the full index](https://kapersky1337.github.io/the-missing-digit/keys/Explore.html)
 
+**[The horse and the silversmith](https://kapersky1337.github.io/the-missing-digit/lookup/)** · In two exports ten hours apart, 22,646 shortened numbers still pass an old directory check. Every one returns a different name. [Replay the joins](lookup/README.md).
+
 In The Metropolitan Museum of Art’s public CSV, Raphael and Rembrandt share the number `16229`. So do eight other artists. The museum’s [Raphael record](https://collectionapi.metmuseum.org/public/collection/v1/objects/437373) ends in 1. Its [Rembrandt record](https://collectionapi.metmuseum.org/public/collection/v1/objects/438379) ends in 7.
 
 ![The ten distinct identifiers from 162290 to 162299, with the missing final digit highlighted.](Ten%20artists.png)

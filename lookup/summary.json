@@ -1,0 +1,89 @@
+{
+  "counts": {
+    "populated": 273831,
+    "one_id": 180382,
+    "all_objects": 476014,
+    "match_in_older_directory": 22646,
+    "different_from_every_display_name_for_target": 22646,
+    "neither_label_empty": 22646,
+    "distinct_earlier_ids_returned": 1347,
+    "distinct_original_ids_affected": 4071,
+    "still_same_key_and_credit_in_last_export": 21020
+  },
+  "all_single": {
+    "keys": 8952,
+    "rows": 180382,
+    "full_ids": 26407,
+    "ambiguous_keys": 5512,
+    "rows_in_ambiguous_keys": 151342,
+    "unavoidable_errors_if_one_answer_per_key": 49708,
+    "matching_pairs": 89687754,
+    "same_id_pairs": 75736112,
+    "different_id_pairs": 13951642
+  },
+  "retained": {
+    "keys": 8641,
+    "rows": 171162,
+    "full_ids": 24773,
+    "ambiguous_keys": 5246,
+    "rows_in_ambiguous_keys": 142688,
+    "unavoidable_errors_if_one_answer_per_key": 45472,
+    "matching_pairs": 88005374,
+    "same_id_pairs": 74776559,
+    "different_id_pairs": 13228815
+  },
+  "witnesses": {
+    "364": [
+      [
+        "364",
+        "1157",
+        "Myer Myers",
+        "Maker",
+        "",
+        ""
+      ],
+      [
+        "364",
+        "115",
+        "Myer Myers",
+        "Maker",
+        "",
+        ""
+      ],
+      [
+        "364",
+        "115",
+        "Myer Myers",
+        "Maker",
+        "",
+        ""
+      ]
+    ],
+    "39901": [
+      [
+        "39901",
+        "11573",
+        "Han Gan",
+        "Artist",
+        "",
+        ""
+      ],
+      [
+        "39901",
+        "1157",
+        "Han Gan",
+        "Artist",
+        "",
+        ""
+      ],
+      [
+        "39901",
+        "1157",
+        "Han Gan",
+        "Artist",
+        "",
+        ""
+      ]
+    ]
+  }
+}

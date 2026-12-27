@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The horse and the silversmith | Zeel Patel</title>
+<meta name="description" content="One digit separates a Tang dynasty painter from a New York silversmith. Try the lookup. Search 22,646 objects in two public files from The Met.">
+<meta property="og:title" content="The horse and the silversmith">
+<meta property="og:description" content="Can you turn an eighth-century painter into a New York silversmith with a single keystroke? A data experiment by Zeel Patel.">
+<meta property="og:url" content="https://kapersky1337.github.io/the-missing-digit/lookup/">
+<meta property="og:image" content="https://kapersky1337.github.io/the-missing-digit/lookup/preview.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Han Gan’s ink horse and Myer Myers’s silver basket. The last digit of 11573 is crossed out.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://kapersky1337.github.io/the-missing-digit/lookup/">
+<style>@@css@@</style>
+</head>
+<body class="bg-[#f7f4eb] text-[#24241e] font-sans selection:bg-[#f4c4a7] [&_a]:underline-offset-4 [&_button]:cursor-pointer [&_button]:transition-colors [&_button]:duration-200 [&_button]:motion-reduce:transition-none [&_:focus-visible]:outline-3 [&_:focus-visible]:outline-offset-4 [&_:focus-visible]:outline-[#bd4928]">
+<main class="mx-auto max-w-[1160px] px-5 sm:px-10">
+<header class="flex gap-3 justify-between items-center py-5 border-b border-black/25 text-[13px]">
+<a href="../" class="hover:underline">The missing digit <span class="hidden sm:inline"> &nbsp; / &nbsp; A second experiment</span></a>
+<span>By <a class="font-semibold hover:underline" href="https://github.com/Kapersky1337">Zeel Patel</a></span>
+</header>
+<article>
+<h1 class="text-[clamp(46px,8vw,100px)] font-serif leading-[.99] tracking-[-.034em] mt-9 sm:mt-12 text-balance">The horse <i>and</i> the silversmith</h1>
+<p class="mt-4 text-lg sm:text-[22px] leading-snug text-balance">A painter in Tang China. A silversmith in colonial New York. <br class="hidden sm:block">One digit separates them in a file from The Met.</p>
+<div class="mt-7 grid md:grid-cols-[1.14fr_1fr] border-y border-black/30">
+<figure class="self-center pt-4 md:py-5 md:pr-7">
+<img src="39901.jpg" class="w-full max-h-[380px] object-cover object-center" width="600" height="450" alt="Han Gan’s white horse, eyes wide and mane flying, tethered to a post in an ink handscroll.">
+<figcaption class="mt-3 text-sm flex justify-between items-baseline gap-3"><a class="underline" href="https://www.metmuseum.org/art/collection/search/39901"><i>Night-Shining White</i>, about 750</a><span class="font-mono text-xs">39901</span></figcaption>
+</figure>
+<section aria-label="Lookup simulator" class="md:border-l md:border-black/25 md:pl-8 py-6 sm:py-8 flex flex-col justify-center">
+<div class="flex justify-between items-center gap-4">
+<p class="font-mono text-xs uppercase tracking-[.09em]">Look up the painter</p>
+<span class="font-mono text-xs" id="time">12:05 UTC</span>
+</div>
+<div class="flex items-end justify-between gap-2 mt-2">
+<span class="font-mono leading-none text-[clamp(42px,6.6vw,80px)] tracking-tight">1157<span class="text-[#a63317]" id="last">3</span></span>
+<button id="change" class="shrink-0 mb-1 bg-[#922b14] hover:bg-[#681b0b] text-white rounded text-sm sm:text-base font-semibold px-4 py-3" type="button">Drop the 3</button>
+</div>
+<div class="min-h-[136px] flex items-center border-y border-black/20 mt-5 py-3 gap-3" aria-live="polite">
+<div class="flex-1"><p class="text-xs font-mono" id="role">ARTIST</p>
+<p class="text-[clamp(32px,4vw,52px)] font-serif leading-tight" id="name">Han Gan</p>
+<a class="underline text-sm" id="result" href="https://www.metmuseum.org/art/collection/search/39901">China, about 750</a></div>
+<a class="w-[34%] max-w-[140px]" id="thumbLink" href="39901.jpg"><img width="140" height="105" class="w-full aspect-[4/3] object-cover" id="thumb" alt="Enlarge the horse" src="39901.jpg"></a></div>
+<p class="mt-4 text-[15px] leading-snug min-h-[4.1em]" id="explain">It’s June 14, 2021. The first file lists Han Gan as 11573. Keep this directory. Now try the number from the second file, released ten hours later.</p>
+</section>
+</div>
+<noscript>With JavaScript off, see the <a class="underline" href="summary.json">three dated records</a>. The second file lists 1157, the first file’s ID for Myer Myers.</noscript>
+<p class="mt-5 max-w-3xl text-base leading-relaxed"><b>The horse never changed hands.</b> Both files name Han Gan. The Met’s website does too. The swap happens here when we use the later number in the earlier directory. Even a check that the number exists lets this one through.</p>
+<nav class="flex gap-x-6 gap-y-3 flex-wrap mt-5 text-sm text-[#842911] font-semibold"><a class="underline" href="#find">Try another name</a><a class="underline" href="#proof">Check the files</a><button id="copy" type="button" class="underline underline-offset-4">Copy experiment link</button></nav>
+<p id="copied" role="status" class="text-sm mt-2 break-all"></p>
+<div class="grid sm:grid-cols-2 divide-y sm:divide-y-0 sm:divide-x divide-black/25 border-y border-black/25 my-12 sm:my-16">
+<div class="py-7 sm:pr-10">
+<h2 class="text-xl">How often does that work?</h2><p class="text-[clamp(60px,8vw,104px)] leading-tight font-serif text-[#922b14]">22,646</p>
+<p>Of 180,382 objects with one original ID, this many still matched an entry in the old directory. <b>Every match returned a different display name.</b> Some names belong to companies or workshops.</p>
+</div>
+<div class="py-7 sm:pl-10">
+<h2 class="text-xl">What if we throw the directory away?</h2><p class="text-[clamp(60px,8vw,104px)] leading-tight font-serif">13,951,642</p>
+<p>Pairs of objects share a shortened number despite having different original IDs. A “more by this artist” feature using only that number would link them. This counts possible links, not recommendations anyone saw.</p>
+</div></div>
+<section id="find" class="scroll-mt-6">
+<h2 class="font-serif text-[50px] sm:text-7xl leading-none tracking-tight">Try a name of your own</h2>
+<p class="max-w-xl mt-4">Search 4,071 original IDs. Each row shows one example credit for each ID and links to both museum records. The files reflect June 2021. Current records can differ.</p>
+<div class="flex mt-6 gap-2">
+<label for="search" class="sr-only">Search the example credits, IDs and affected object numbers</label>
+<input class="w-full min-w-0 border border-black/50 bg-white rounded px-3 py-3.5 text-base" id="search" placeholder="Name, ID or object number" type="search" autocomplete="off">
+<button id="draw" type="button" class="shrink-0 bg-[#24241e] rounded text-white font-medium px-4 text-sm hover:bg-[#922b14]">Surprise me</button>
+</div>
+<div class="flex flex-wrap gap-x-4 gap-y-2 mt-3 text-sm"><span>Try</span><button class="underline underline-offset-4" data-id="11573">Han Gan</button><button class="underline underline-offset-4" data-id="11406">Utagawa Toyokuni I</button><button class="underline underline-offset-4" data-id="54847">Stephen Shore</button><button class="underline underline-offset-4" data-id="">Show all</button></div>
+<p class="font-mono text-xs uppercase tracking-wide mt-7 mb-3" id="count" role="status"></p>
+<div id="hits" class="border-t border-black/35"></div>
+<button class="rounded border border-black/50 px-5 py-3 text-sm mt-5 hover:bg-black/5" id="more">Show more</button>
+</section>
+<section class="mt-14 sm:mt-20 border-t border-black/40 pt-8 pb-12 grid gap-5 md:grid-cols-[1fr_2fr]" id="proof">
+<h2 class="font-serif text-5xl leading-none">Check the files</h2>
+<div class="leading-relaxed space-y-4 [&_a]:underline">
+<p>Open <a href="https://github.com/metmuseum/openaccess/commit/117ac604063d2ec5beef39bff30f5da588f87077">the first file</a> and <a href="https://github.com/metmuseum/openaccess/commit/26f972959e9555e6eb6ce6a7d8109af23eb56a28">the second</a>. Find Object ID 39901 in each. Compare its Constituent ID with 364 in the first. Then open the museum API for <a href="https://collectionapi.metmuseum.org/public/collection/v1/objects/39901">the horse</a> and <a href="https://collectionapi.metmuseum.org/public/collection/v1/objects/364">the basket</a>.</p>
+<p>Both files contain the same 476,014 object IDs in the same order. Exclude empty cells and lists. For each remaining row the last digit vanished. The display name, role, prefix and suffix agree after trimming spaces.</p>
+<p>In the <a href="https://github.com/metmuseum/openaccess/commit/45c700be6bf38a0af7974a5edf14e86bb0df6480">December 21, 2026 export</a>, 21,020 of these 22,646 objects still carry the shortened key and those same four credit fields. Distinct IDs need not mean distinct people. The two tests measure different things and should never be added.</p>
+<p><a href="matches.csv" download>All 22,646 matches</a> · <a href="groups.csv" download>Recount the pairs</a> · <a href="summary.json">Totals</a> · <a href="https://github.com/Kapersky1337/the-missing-digit/tree/main/lookup">Reproduce both tests</a></p>
+<p class="text-sm text-[#535249]">An independent study by Zeel Patel, December 27, 2026. The Met has no role in this study. <a href="https://github.com/Kapersky1337/the-missing-digit/tree/main/keys/history">Prior reports and chronology</a>. Data and images from The Metropolitan Museum of Art, New York, <a href="https://www.metmuseum.org/hubs/open-access">CC0</a>. Han Gan, <i>Night-Shining White</i>, Purchase, The Dillon Fund Gift, 1977. Myer Myers, <a href="https://www.metmuseum.org/art/collection/search/364"><i>Basket</i></a>, Morris K. Jesup Fund, 1954. <a href="https://github.com/Kapersky1337/the-missing-digit/tree/main/notices">Licenses</a>.</p>
+</div></section></article></main>
+<script id="records" type="application/json">@@data@@</script><script>@@js@@</script></body></html>
